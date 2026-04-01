@@ -1,0 +1,16 @@
+order_id,customer_id,product,category,quantity,unit_price,country,order_date,status
+1001,C001,Laptop Pro,Electronics,2,1200.00,France,2024-01-15,completed
+1002,C002,Wireless Mouse,Electronics,5,25.00,Germany,2024-01-16,completed
+1003,C003,Office Chair,Furniture,1,350.00,France,2024-01-17,pending
+1004,C001,USB Hub,Electronics,3,40.00,France,2024-01-18,completed
+1005,C004,Standing Desk,Furniture,1,600.00,Spain,2024-01-19,cancelled
+1006,C005,Mechanical Keyboard,Electronics,2,150.00,Germany,2024-01-20,completed
+1007,C002,Monitor 4K,Electronics,1,800.00,France,2024-01-21,completed
+1008,C006,Desk Lamp,Furniture,4,45.00,Italy,2024-01-22,completed
+1009,C003,Webcam HD,Electronics,2,90.00,Spain,2024-01-23,pending
+1010,C007,Ergonomic Chair,Furniture,2,420.00,France,2024-01-24,completed
+1011,C005,Laptop Pro,Electronics,1,1200.00,Germany,2024-01-25,completed
+1012,C008,Mousepad XL,Electronics,6,20.00,Italy,2024-01-26,cancelled
+1013,C004,Bookshelf,Furniture,1,180.00,France,2024-01-27,completed
+1014,C009,Headphones,Electronics,3,200.00,Germany,2024-01-28,completed
+1015,C007,Standing Desk,Furniture,1,600.00,Spain,2024-01-29,pending
